@@ -88,11 +88,11 @@ Technologies utilisées
 ![Connexion utilisateur](./ScreenShots/18.PNG)
 1. Cloner le dépôt GitHub :
 
-git clone https://github.com/MaryamElfouti/ZAYNA.git
+git clone https://github.com/MaryamElfouti/siteWeb
 
 2. Accéder au dossier du projet :
 
-cd ZAYNA
+cd siteWeb 
 
 3. Ouvrir le fichier "index.html" dans un navigateur web.
 
